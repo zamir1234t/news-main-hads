@@ -9,3 +9,4 @@
 .vscode/settings.json
 /misc.xml
 /main.py
+.vscode/*
